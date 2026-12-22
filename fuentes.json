@@ -1,0 +1,914 @@
+{
+ "_nota": "Fuentes de las dos versiones anteriores, juntas. «directa»: deja leer su RSS desde el navegador (CORS); son las únicas que lee la página sola. El resto, y Google Noticias, los lee el recolector.",
+ "_miradas": "Clasificación PROPUESTA de la primera versión, a validar: línea editorial documentada de cada medio. Los medios sin mirada cuentan en la suma, pero no pintan ninguna barrita.",
+ "miradas": {
+  "referencia": "Diario de referencia",
+  "derecha": "Derecha",
+  "izquierda": "Izquierda",
+  "humanista": "Humanista",
+  "empresaria": "Empresarial",
+  "independiente": "Independiente",
+  "agencia": "Agencia de noticias"
+ },
+ "paises": {
+  "AR": {
+   "idioma": "es",
+   "medios": {
+    "referencia": {
+     "n": "La Nación",
+     "u": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml"
+    },
+    "derecha": {
+     "n": "Infobae",
+     "u": "https://www.infobae.com/arc/outboundfeeds/rss/?outputType=xml",
+     "nota": "centroderecha"
+    },
+    "izquierda": {
+     "n": "Página/12",
+     "u": "https://www.pagina12.com.ar/arc/outboundfeeds/rss/?outputType=xml"
+    },
+    "humanista": {
+     "n": "Revista Anfibia",
+     "u": "https://www.revistaanfibia.com/feed/",
+     "nota": "UNSAM: crónica, ensayo y derechos humanos"
+    },
+    "empresaria": {
+     "n": "El Cronista",
+     "u": "https://www.cronista.com/files/rss/news.xml"
+    },
+    "independiente": {
+     "n": "Perfil",
+     "u": "https://www.perfil.com/feed"
+    }
+   }
+  },
+  "BR": {
+   "idioma": "pt",
+   "medios": {
+    "referencia": {
+     "n": "Folha de S.Paulo",
+     "u": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml"
+    },
+    "derecha": {
+     "n": "Gazeta do Povo",
+     "u": "https://www.gazetadopovo.com.br/feed/rss/republica.xml"
+    },
+    "izquierda": {
+     "n": "Brasil de Fato",
+     "u": "https://www.brasildefato.com.br/feed/"
+    },
+    "humanista": {
+     "n": "Agência Pública",
+     "u": "https://apublica.org/feed/",
+     "nota": "periodismo de investigación y derechos humanos, sin fines de lucro"
+    },
+    "empresaria": {
+     "n": "Valor Econômico",
+     "u": "https://valor.globo.com/rss/valor"
+    },
+    "independiente": {
+     "n": "Nexo Jornal",
+     "u": "https://www.nexojornal.com.br/rss.xml"
+    }
+   }
+  },
+  "CL": {
+   "idioma": "es",
+   "medios": {
+    "referencia": {
+     "n": "La Tercera",
+     "u": "https://www.latercera.com/arc/outboundfeeds/rss/?outputType=xml",
+     "nota": "El Mercurio no respondió"
+    },
+    "derecha": {
+     "n": "Ex-Ante",
+     "u": "https://www.ex-ante.cl/feed/",
+     "nota": "centroderecha"
+    },
+    "izquierda": {
+     "n": "Radio Universidad de Chile",
+     "u": "https://radio.uchile.cl/feed/",
+     "nota": "centroizquierda"
+    },
+    "humanista": {
+     "n": "CIPER",
+     "u": "https://www.ciperchile.cl/feed/",
+     "nota": "investigación y derechos humanos, sin fines de lucro"
+    },
+    "empresaria": {
+     "n": "Diario Financiero",
+     "u": "https://www.df.cl/noticias/site/list/port/rss.xml",
+     "directa": true
+    },
+    "independiente": {
+     "n": "Cooperativa",
+     "u": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss_3___1.xml",
+     "directa": true
+    }
+   }
+  },
+  "UY": {
+   "idioma": "es",
+   "medios": {
+    "referencia": {
+     "n": "El País (Uruguay)",
+     "u": "https://www.elpais.com.uy/rss/",
+     "nota": "centroderecha"
+    },
+    "derecha": null,
+    "_faltan": "derecha y empresarial: El Observador y Búsqueda no tienen RSS que responda",
+    "izquierda": {
+     "n": "la diaria",
+     "u": "https://ladiaria.com.uy/feeds/articulos/"
+    },
+    "humanista": {
+     "n": "Brecha",
+     "u": "https://brecha.com.uy/feed/",
+     "nota": "semanario de cultura, análisis y derechos humanos",
+     "directa": true
+    },
+    "empresaria": null,
+    "independiente": {
+     "n": "Montevideo Portal",
+     "u": "https://www.montevideo.com.uy/anxml.aspx?58"
+    }
+   }
+  },
+  "MX": {
+   "idioma": "es",
+   "medios": {
+    "referencia": {
+     "n": "El Universal",
+     "u": "https://www.eluniversal.com.mx/arc/outboundfeeds/rss/?outputType=xml"
+    },
+    "derecha": {
+     "n": "Reforma",
+     "u": "https://www.reforma.com/rss/portada.xml",
+     "nota": "centroderecha"
+    },
+    "izquierda": {
+     "n": "La Jornada",
+     "u": "https://www.jornada.com.mx/rss/edicion.xml"
+    },
+    "humanista": {
+     "n": "Nexos",
+     "u": "https://www.nexos.com.mx/?feed=rss2",
+     "nota": "revista de pensamiento y cultura"
+    },
+    "empresaria": {
+     "n": "El Financiero",
+     "u": "https://www.elfinanciero.com.mx/arc/outboundfeeds/rss/?outputType=xml"
+    },
+    "independiente": {
+     "n": "El Sol de México",
+     "u": "https://www.elsoldemexico.com.mx/rss.xml",
+     "nota": "a validar: Animal Político no respondió"
+    }
+   }
+  },
+  "CO": {
+   "idioma": "es",
+   "medios": {
+    "referencia": {
+     "n": "El Tiempo",
+     "u": "https://www.eltiempo.com/rss/colombia.xml"
+    },
+    "derecha": {
+     "n": "Semana",
+     "u": "https://www.semana.com/arc/outboundfeeds/rss/?outputType=xml"
+    },
+    "izquierda": {
+     "n": "Razón Pública",
+     "u": "https://razonpublica.com/feed/",
+     "nota": "centroizquierda, análisis académico; El Espectador no respondió"
+    },
+    "humanista": {
+     "n": "Cerosetenta",
+     "u": "https://cerosetenta.uniandes.edu.co/feed/",
+     "nota": "Universidad de los Andes: cultura y derechos humanos"
+    },
+    "empresaria": {
+     "n": "La República",
+     "u": "https://www.larepublica.co/rss/"
+    },
+    "independiente": {
+     "n": "La Silla Vacía",
+     "u": "https://www.lasillavacia.com/feed/"
+    }
+   }
+  },
+  "ES": {
+   "idioma": "es",
+   "medios": {
+    "referencia": {
+     "n": "El País",
+     "u": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
+     "directa": true
+    },
+    "derecha": {
+     "n": "ABC",
+     "u": "https://www.abc.es/rss/2.0/portada/"
+    },
+    "izquierda": {
+     "n": "El Salto",
+     "u": "https://www.elsaltodiario.com/general/feed"
+    },
+    "humanista": {
+     "n": "elDiario.es",
+     "u": "https://www.eldiario.es/rss/",
+     "nota": "a validar: centroizquierda con foco en derechos; CTXT no respondió"
+    },
+    "empresaria": {
+     "n": "Cinco Días",
+     "u": "https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/portada",
+     "directa": true
+    },
+    "independiente": {
+     "n": "El Confidencial",
+     "u": "https://rss.elconfidencial.com/espana/",
+     "directa": true
+    }
+   }
+  },
+  "US": {
+   "idioma": "en",
+   "medios": {
+    "referencia": {
+     "n": "The New York Times",
+     "u": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+     "directa": true
+    },
+    "derecha": {
+     "n": "Fox News",
+     "u": "https://moxie.foxnews.com/google-publisher/latest.xml",
+     "directa": true
+    },
+    "izquierda": {
+     "n": "The Nation",
+     "u": "https://www.thenation.com/feed/?post_type=article"
+    },
+    "humanista": {
+     "n": "The Atlantic",
+     "u": "https://www.theatlantic.com/feed/all/",
+     "nota": "ideas, cultura y sociedad"
+    },
+    "empresaria": {
+     "n": "The Wall Street Journal",
+     "u": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+     "directa": true
+    },
+    "independiente": {
+     "n": "PBS NewsHour",
+     "u": "https://www.pbs.org/newshour/feeds/rss/headlines",
+     "nota": "televisión pública"
+    }
+   }
+  },
+  "GB": {
+   "idioma": "en",
+   "medios": {
+    "referencia": {
+     "n": "BBC News",
+     "u": "https://feeds.bbci.co.uk/news/rss.xml",
+     "nota": "servicio público; The Times y The Guardian no dejaron leer su RSS"
+    },
+    "derecha": {
+     "n": "The Telegraph",
+     "u": "https://www.telegraph.co.uk/rss.xml"
+    },
+    "izquierda": {
+     "n": "New Statesman",
+     "u": "https://www.newstatesman.com/feed"
+    },
+    "humanista": {
+     "n": "The Conversation (Reino Unido)",
+     "u": "https://theconversation.com/uk/articles.atom",
+     "nota": "artículos de académicos"
+    },
+    "empresaria": {
+     "n": "Financial Times",
+     "u": "https://www.ft.com/rss/home"
+    },
+    "independiente": {
+     "n": "The Independent",
+     "u": "https://www.independent.co.uk/news/uk/rss"
+    }
+   }
+  },
+  "FR": {
+   "idioma": "fr",
+   "medios": {
+    "referencia": {
+     "n": "Le Monde",
+     "u": "https://www.lemonde.fr/rss/une.xml"
+    },
+    "derecha": {
+     "n": "Le Figaro",
+     "u": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
+    },
+    "izquierda": {
+     "n": "Libération",
+     "u": "https://www.liberation.fr/arc/outboundfeeds/rss-all/?outputType=xml"
+    },
+    "humanista": {
+     "n": "Le Monde diplomatique",
+     "u": "https://www.monde-diplomatique.fr/rss/",
+     "nota": "pensamiento, cultura y derechos; línea de izquierda"
+    },
+    "empresaria": {
+     "n": "La Tribune",
+     "u": "https://www.latribune.fr/rss/rubriques/actualite.html",
+     "nota": "Les Échos no respondió"
+    },
+    "independiente": {
+     "n": "franceinfo",
+     "u": "https://www.francetvinfo.fr/titres.rss",
+     "nota": "servicio público"
+    }
+   }
+  }
+ },
+ "internacionales": [
+  {
+   "n": "BBC Mundo",
+   "u": "https://feeds.bbci.co.uk/mundo/rss.xml",
+   "idioma": "es"
+  },
+  {
+   "n": "DW",
+   "u": "https://rss.dw.com/rdf/rss-sp-all",
+   "idioma": "es",
+   "directa": true
+  },
+  {
+   "n": "France 24",
+   "u": "https://www.france24.com/es/rss",
+   "idioma": "es"
+  },
+  {
+   "n": "Noticias ONU",
+   "u": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
+   "idioma": "es"
+  }
+ ],
+ "mas": [
+  {
+   "n": "El País (Argentina)",
+   "u": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/argentina/portada",
+   "pais": null,
+   "idioma": "es",
+   "mirada": "internacional",
+   "directa": true,
+   "nota": "edición Argentina de El País de España"
+  },
+  {
+   "n": "Noticias Argentinas",
+   "u": "https://noticiasargentinas.com/rss",
+   "pais": "AR",
+   "idioma": "es",
+   "mirada": "agencia",
+   "directa": true
+  },
+  {
+   "n": "Agência Brasil",
+   "u": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
+   "pais": "BR",
+   "idioma": "pt",
+   "mirada": "agencia",
+   "directa": true,
+   "nota": "agencia pública"
+  },
+  {
+   "n": "El País (México)",
+   "u": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/mexico/portada",
+   "pais": null,
+   "idioma": "es",
+   "mirada": "internacional",
+   "directa": true
+  },
+  {
+   "n": "El País (Chile)",
+   "u": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/chile/portada",
+   "pais": null,
+   "idioma": "es",
+   "mirada": "internacional",
+   "directa": true
+  },
+  {
+   "n": "El País (América)",
+   "u": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
+   "pais": null,
+   "idioma": "es",
+   "mirada": "internacional",
+   "directa": true
+  },
+  {
+   "n": "El País (Internacional)",
+   "u": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
+   "pais": null,
+   "idioma": "es",
+   "mirada": "internacional",
+   "directa": true
+  },
+  {
+   "n": "The New York Times (Mundo)",
+   "u": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+   "pais": null,
+   "idioma": "en",
+   "mirada": "internacional",
+   "directa": true
+  },
+  {
+   "n": "The New York Times (Américas)",
+   "u": "https://rss.nytimes.com/services/xml/rss/nyt/Americas.xml",
+   "pais": null,
+   "idioma": "en",
+   "mirada": "internacional",
+   "directa": true
+  }
+ ],
+ "argentina": [
+  {
+   "n": "La Nación",
+   "u": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/politica/?outputType=xml"
+  },
+  {
+   "n": "Infobae",
+   "u": "https://www.infobae.com/arc/outboundfeeds/rss/category/economia/?outputType=xml"
+  },
+  {
+   "n": "Clarín",
+   "u": "https://www.clarin.com/rss/lo-ultimo/"
+  },
+  {
+   "n": "Clarín",
+   "u": "https://www.clarin.com/rss/politica/"
+  },
+  {
+   "n": "Clarín",
+   "u": "https://www.clarin.com/rss/economia/"
+  },
+  {
+   "n": "TN",
+   "u": "https://tn.com.ar/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+   "n": "Ámbito",
+   "u": "https://www.ambito.com/rss/pages/home.xml"
+  }
+ ],
+ "cultura": [
+  {
+   "n": "El País (Cultura)",
+   "u": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/cultura/portada",
+   "idioma": "es",
+   "directa": true
+  },
+  {
+   "n": "Babelia (El País)",
+   "u": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/babelia/portada",
+   "idioma": "es",
+   "directa": true,
+   "nota": "libros y pensamiento"
+  },
+  {
+   "n": "DW (Cultura)",
+   "u": "https://rss.dw.com/xml/rss-sp-cul",
+   "idioma": "es",
+   "directa": true
+  },
+  {
+   "n": "franceinfo (Culture)",
+   "u": "https://www.francetvinfo.fr/culture.rss",
+   "idioma": "fr"
+  },
+  {
+   "n": "The New York Times (Arts)",
+   "u": "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml",
+   "idioma": "en",
+   "directa": true
+  }
+ ],
+ "innovacion": [
+  {
+   "n": "Wired (IA)",
+   "u": "https://www.wired.com/feed/tag/ai/latest/rss",
+   "idioma": "en",
+   "directa": true
+  },
+  {
+   "n": "El País (Tecnología)",
+   "u": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada",
+   "idioma": "es",
+   "directa": true
+  },
+  {
+   "n": "The New York Times (Tecnología)",
+   "u": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml",
+   "idioma": "en",
+   "directa": true
+  },
+  {
+   "n": "The Wall Street Journal (Tecnología)",
+   "u": "https://feeds.content.dowjones.io/public/rss/RSSWSJD",
+   "idioma": "en",
+   "directa": true
+  },
+  {
+   "n": "MIT Technology Review",
+   "u": "https://www.technologyreview.com/feed/",
+   "idioma": "en"
+  },
+  {
+   "n": "The Verge (IA)",
+   "u": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+   "idioma": "en"
+  },
+  {
+   "n": "The Guardian (IA)",
+   "u": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
+   "idioma": "en"
+  },
+  {
+   "n": "Xataka",
+   "u": "https://www.xataka.com/feedburner.xml",
+   "idioma": "es"
+  },
+  {
+   "n": "Hipertextual",
+   "u": "https://hipertextual.com/feed",
+   "idioma": "es"
+  },
+  {
+   "n": "IEEE Spectrum (IA)",
+   "u": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
+   "idioma": "en"
+  }
+ ],
+ "temas": {
+  "_nota": "Sección «Neurociencia y cosmetología»: no entran en el mapa ni en lo imperdible. Las de cada tema se muestran todas; las de «general» solo si nombran el tema. Se eligieron fuentes profesionales y de investigación, no revistas de consumo.",
+  "neurociencia": [
+   {
+    "n": "Neuroscience News",
+    "u": "https://neurosciencenews.com/feed/",
+    "idioma": "en"
+   },
+   {
+    "n": "ScienceDaily",
+    "u": "https://www.sciencedaily.com/rss/mind_brain.xml",
+    "idioma": "en",
+    "nota": "sección Mente y cerebro"
+   },
+   {
+    "n": "The Transmitter",
+    "u": "https://www.thetransmitter.org/feed/",
+    "idioma": "en"
+   },
+   {
+    "n": "Nature Neuroscience",
+    "u": "https://www.nature.com/neuro.rss",
+    "idioma": "en",
+    "nota": "revista científica"
+   }
+  ],
+  "cosmetologia": [
+   {
+    "n": "Cosmetics Business",
+    "u": "https://cosmeticsbusiness.com/rss",
+    "idioma": "en",
+    "nota": "industria"
+   },
+   {
+    "n": "Premium Beauty News",
+    "u": "https://www.premiumbeautynews.com/spip.php?page=backend",
+    "idioma": "en",
+    "nota": "industria"
+   },
+   {
+    "n": "Global Cosmetic Industry",
+    "u": "https://www.gcimagazine.com/rss",
+    "idioma": "en",
+    "nota": "industria y formulación",
+    "directa": true
+   },
+   {
+    "n": "Dermatology Times",
+    "u": "https://www.dermatologytimes.com/rss",
+    "idioma": "en",
+    "nota": "dermatología"
+   },
+   {
+    "n": "ScienceDaily",
+    "u": "https://www.sciencedaily.com/rss/health_medicine/skin_care.xml",
+    "idioma": "en",
+    "nota": "sección Cuidado de la piel"
+   }
+  ],
+  "general": [
+   {
+    "n": "El País",
+    "u": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ciencia/portada",
+    "idioma": "es",
+    "nota": "sección Ciencia",
+    "directa": true
+   },
+   {
+    "n": "The Conversation",
+    "u": "https://theconversation.com/es/articles.atom",
+    "idioma": "es"
+   },
+   {
+    "n": "Infobae",
+    "u": "https://www.infobae.com/arc/outboundfeeds/rss/category/salud/",
+    "idioma": "es",
+    "nota": "sección Salud"
+   },
+   {
+    "n": "Europa Press",
+    "u": "https://www.europapress.es/rss/rss.aspx?ch=00298",
+    "idioma": "es",
+    "nota": "sección Ciencia"
+   }
+  ]
+ },
+ "_google": "Google Noticias en español: portadas por sección (traen qué otros medios cuentan lo mismo) y una búsqueda por tema. De cosmetología se buscan solo términos profesionales, no belleza de consumo.",
+ "google": [
+  {
+   "n": "portada"
+  },
+  {
+   "n": "mundo",
+   "seccion": "WORLD"
+  },
+  {
+   "n": "país",
+   "seccion": "NATION"
+  },
+  {
+   "n": "negocios",
+   "seccion": "BUSINESS"
+  },
+  {
+   "n": "tecnología",
+   "seccion": "TECHNOLOGY"
+  },
+  {
+   "n": "ciencia",
+   "seccion": "SCIENCE"
+  },
+  {
+   "n": "salud",
+   "seccion": "HEALTH"
+  },
+  {
+   "tema": "Geopolítica",
+   "q": "(OTAN OR \"Consejo de Seguridad\" OR Mercosur OR BRICS OR G20 OR \"Unión Europea\") when:2d"
+  },
+  {
+   "tema": "Política",
+   "q": "(Congreso OR Senado OR \"Casa Rosada\" OR gobernadores) Argentina when:2d"
+  },
+  {
+   "tema": "Economía",
+   "q": "(inflación OR FMI OR \"Banco Central\" OR exportaciones) when:2d"
+  },
+  {
+   "tema": "Inteligencia artificial",
+   "q": "\"inteligencia artificial\" when:2d"
+  },
+  {
+   "tema": "Tecnología",
+   "q": "(ciberseguridad OR semiconductores OR satélite OR robótica) when:2d"
+  },
+  {
+   "tema": "Ciencia",
+   "q": "(científicos OR CONICET OR telescopio OR arqueólogos) descubrimiento when:2d"
+  },
+  {
+   "tema": "Neurociencia",
+   "q": "(neurociencia OR Alzheimer OR neuronas OR neurólogos) estudio when:2d"
+  },
+  {
+   "tema": "Cosmetología",
+   "q": "(dermatología OR dermatólogos OR cosmetología) piel when:3d"
+  },
+  {
+   "tema": "Cosmetología",
+   "q": "(retinol OR niacinamida OR \"ácido hialurónico\" OR \"protector solar\") when:3d"
+  },
+  {
+   "tema": "Educación",
+   "q": "(universidades OR docentes OR \"sistema educativo\" OR escuelas) when:2d"
+  },
+  {
+   "tema": "Ambiente",
+   "q": "(\"cambio climático\" OR \"incendios forestales\" OR sequía OR biodiversidad) when:2d"
+  },
+  {
+   "tema": "Cultura",
+   "q": "(museo OR literatura OR \"muestra de arte\" OR patrimonio) when:2d"
+  }
+ ],
+ "_agenda": "Frases con las que los medios anuncian lo que viene. De ahí se saca la fecha.",
+ "agenda": [
+  "(\"esta semana\" OR \"próxima semana\") agenda when:3d",
+  "(\"se votará\" OR \"sesión especial\" OR \"se debatirá\") when:3d",
+  "(cumbre OR elecciones) diciembre OR enero when:3d",
+  "(paro OR huelga OR marcha) convocan when:3d",
+  "(\"dará a conocer\" OR \"se conocerá\") when:3d",
+  "(\"comenzará\" OR \"llegará\") anuncio when:3d",
+  "(feriado OR \"vence el plazo\" OR \"entra en vigencia\") when:3d",
+  "\"lo que viene\" economía OR política when:3d"
+ ],
+ "_pasados": "Para armar días que faltan: búsquedas por sitio y por tema con after: y before:.",
+ "pasados": [
+  "site:infobae.com",
+  "site:clarin.com",
+  "site:lanacion.com.ar",
+  "site:perfil.com",
+  "site:cronista.com",
+  "site:ambito.com",
+  "site:pagina12.com.ar",
+  "site:tn.com.ar",
+  "site:elpais.com",
+  "site:bbc.com/mundo",
+  "site:dw.com/es",
+  "site:france24.com/es",
+  "geopolítica OR guerra OR cumbre",
+  "economía OR inflación OR FMI",
+  "científicos OR estudio descubrimiento",
+  "neurociencia OR Alzheimer",
+  "tecnología OR ciberseguridad",
+  "\"inteligencia artificial\"",
+  "dermatología OR retinol OR \"protector solar\"",
+  "museo OR literatura OR patrimonio",
+  "universidad OR docentes",
+  "salud OR vacuna",
+  "\"cambio climático\" OR incendios"
+ ],
+ "alias": {
+  "BBC": "BBC Mundo",
+  "bbc.com": "BBC Mundo",
+  "BBC News Mundo": "BBC Mundo",
+  "dw.com": "DW",
+  "Deutsche Welle": "DW",
+  "DW Español": "DW",
+  "France 24 Español": "France 24",
+  "Página|12": "Página/12",
+  "Pagina 12": "Página/12",
+  "lanacion.com.ar": "La Nación",
+  "LA NACION": "La Nación",
+  "El Cronista Comercial": "El Cronista",
+  "cronista.com": "El Cronista",
+  "Perfil.com": "Perfil",
+  "elpais.com": "El País",
+  "EL PAÍS": "El País",
+  "El País Uruguay": "El País (Uruguay)",
+  "elpais.com.uy": "El País (Uruguay)",
+  "Diario EL PAIS Uruguay": "El País (Uruguay)",
+  "El Diario": "elDiario.es",
+  "Noticias de la ONU": "Noticias ONU",
+  "UN News": "Noticias ONU",
+  "ambito.com": "Ámbito",
+  "Ámbito Financiero": "Ámbito",
+  "TN - Todo Noticias": "TN",
+  "Todo Noticias": "TN",
+  "clarin.com": "Clarín",
+  "Reuters": {
+   "n": "Reuters",
+   "p": "int"
+  },
+  "EFE": {
+   "n": "EFE",
+   "p": "ES"
+  },
+  "Agencia EFE": {
+   "n": "EFE",
+   "p": "ES"
+  },
+  "CNN en Español": {
+   "n": "CNN en Español",
+   "p": "US"
+  },
+  "CNN": {
+   "n": "CNN en Español",
+   "p": "US"
+  },
+  "Bloomberg Línea": {
+   "n": "Bloomberg Línea",
+   "p": "int"
+  },
+  "euronews.com": {
+   "n": "Euronews",
+   "p": "int"
+  },
+  "Euronews": {
+   "n": "Euronews",
+   "p": "int"
+  },
+  "Europa Press": {
+   "n": "Europa Press",
+   "p": "ES"
+  },
+  "La Vanguardia": {
+   "n": "La Vanguardia",
+   "p": "ES"
+  },
+  "El Mundo": {
+   "n": "El Mundo",
+   "p": "ES"
+  },
+  "20Minutos": {
+   "n": "20minutos",
+   "p": "ES"
+  },
+  "RTVE.es": {
+   "n": "RTVE",
+   "p": "ES"
+  },
+  "La Voz del Interior": {
+   "n": "La Voz del Interior",
+   "p": "AR"
+  },
+  "La Voz": {
+   "n": "La Voz del Interior",
+   "p": "AR"
+  },
+  "iProfesional": {
+   "n": "iProfesional",
+   "p": "AR"
+  },
+  "iProfesional.com": {
+   "n": "iProfesional",
+   "p": "AR"
+  },
+  "Los Andes": {
+   "n": "Los Andes",
+   "p": "AR"
+  },
+  "La Capital": {
+   "n": "La Capital",
+   "p": "AR"
+  },
+  "El Destape": {
+   "n": "El Destape",
+   "p": "AR"
+  },
+  "Letra P": {
+   "n": "Letra P",
+   "p": "AR"
+  },
+  "Chequeado": {
+   "n": "Chequeado",
+   "p": "AR"
+  },
+  "Minuto Uno": {
+   "n": "Minuto Uno",
+   "p": "AR"
+  },
+  "A24": {
+   "n": "A24",
+   "p": "AR"
+  },
+  "C5N": {
+   "n": "C5N",
+   "p": "AR"
+  },
+  "El Economista": {
+   "n": "El Economista",
+   "p": "AR"
+  },
+  "BioBioChile": {
+   "n": "BioBioChile",
+   "p": "CL"
+  },
+  "Emol": {
+   "n": "Emol",
+   "p": "CL"
+  },
+  "El Espectador": {
+   "n": "El Espectador",
+   "p": "CO"
+  },
+  "El Comercio": {
+   "n": "El Comercio",
+   "p": "PE"
+  },
+  "RPP Noticias": {
+   "n": "RPP",
+   "p": "PE"
+  },
+  "Milenio": {
+   "n": "Milenio",
+   "p": "MX"
+  },
+  "Excélsior": {
+   "n": "Excélsior",
+   "p": "MX"
+  },
+  "National Geographic": {
+   "n": "National Geographic",
+   "p": "int"
+  }
+ }
+}
